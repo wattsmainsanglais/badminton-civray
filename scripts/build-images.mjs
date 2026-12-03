@@ -13,13 +13,7 @@ console.log(`banner trimmed to ${meta.width}x${meta.height}`)
 await sharp(trimmed).resize({ width: 1600 }).webp({ quality: 88 }).toFile(`${out}/banner-1600.webp`)
 await sharp(trimmed).resize({ width: 800 }).webp({ quality: 88 }).toFile(`${out}/banner-800.webp`)
 
-// Favicon: the right-hand shuttlecock from the banner, on a square
-const shuttle = await sharp('raw/banner.png')
-  .extract({ left: 1630, top: 255, width: 200, height: 200 })
-  .toBuffer()
-await sharp(shuttle).resize(512, 512).png().toFile('public/icon-512.png')
-await sharp(shuttle).resize(180, 180).png().toFile('public/apple-touch-icon.png')
-await sharp(shuttle).resize(48, 48).png().toFile('public/favicon.png')
+// Favicons come from favicon_io, cleaned by scripts/clean-favicon.mjs
 
 // Social share image (1200x630), banner centred on white
 const ogBanner = await sharp(trimmed).resize({ width: 1040 }).toBuffer()

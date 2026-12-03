@@ -18,6 +18,7 @@ export default function App() {
             <li><a className="hover:text-club" href="#creneaux">{t.nav.schedule}</a></li>
             <li><a className="hover:text-club" href="#adhesion">{t.nav.join}</a></li>
             <li><a className="hover:text-club" href="#photos">{t.nav.photos}</a></li>
+            <li><a className="hover:text-club" href="#questions">{t.nav.faq}</a></li>
             <li><a className="hover:text-club" href="#contact">{t.nav.contact}</a></li>
           </ul>
           <div className="flex gap-2 sm:hidden">
@@ -47,8 +48,9 @@ export default function App() {
                   fetchPriority="high"
                 />
               </picture>
+              <span className="mt-6 block font-display text-xl font-bold text-club sm:text-2xl">{t.hero.heading}</span>
             </h1>
-            <p className="mx-auto mt-6 max-w-xl text-lg text-ink sm:text-xl">{t.hero.tagline}</p>
+            <p className="mx-auto mt-2 max-w-xl text-lg text-ink sm:text-xl">{t.hero.tagline}</p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
                 href="#creneaux"
@@ -148,7 +150,7 @@ export default function App() {
                   src={`/images/${p}-1200.webp`}
                   srcSet={`/images/${p}-700.webp 700w, /images/${p}-1200.webp 1200w`}
                   sizes={i === 0 ? '(min-width: 1024px) 992px, 100vw' : '(min-width: 1024px) 488px, (min-width: 640px) 50vw, 100vw'}
-                  alt=""
+                  alt={t.photos.alts[i]}
                   width={1600}
                   height={1200}
                   loading="lazy"
@@ -159,8 +161,23 @@ export default function App() {
           </div>
         </section>
 
+        {/* Questions */}
+        <section id="questions" className="py-16">
+          <div className="mx-auto max-w-3xl px-4">
+            <h2 className="font-display text-3xl font-extrabold text-ink sm:text-4xl">{t.faq.title}</h2>
+            <div className="mt-8 divide-y divide-sky/20">
+              {t.faq.items.map((f) => (
+                <div key={f.q} className="py-5">
+                  <h3 className="font-display text-lg font-bold text-club">{f.q}</h3>
+                  <p className="mt-1 text-ink">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Contact */}
-        <section id="contact" className="py-16 text-center">
+        <section id="contact" className="bg-mist py-16 text-center">
           <div className="mx-auto max-w-xl px-4">
             <h2 className="font-display text-3xl font-extrabold text-ink sm:text-4xl">{t.contact.title}</h2>
             <p className="mt-3 text-ink/80">{t.contact.text}</p>
@@ -186,7 +203,7 @@ export default function App() {
       </main>
 
       <footer className="border-t border-sky/15 py-6 text-center text-sm text-ink/70">
-        <p>© {new Date().getFullYear()} Civray Badminton Loisir 86</p>
+        <p suppressHydrationWarning>© {new Date().getFullYear()} Civray Badminton Loisir 86</p>
         <p className="mt-1">
           {t.footer.by}{' '}
           <a href="https://www.awattsdev.eu/fr" target="_blank" rel="noopener" className="font-semibold text-club hover:underline">

@@ -19,9 +19,11 @@ export const social = {
 }
 
 export const content = {
-  nav: { club: 'Le club', schedule: 'Créneaux', join: 'Adhésion', photos: 'Photos', contact: 'Contact' },
+  nav: { club: 'Le club', schedule: 'Créneaux', join: 'Adhésion', photos: 'Photos', faq: 'Questions', contact: 'Contact' },
   hero: {
-    tagline: 'Badminton loisir à Civray et Savigné. Tous niveaux, pour le plaisir de jouer.',
+    // Part of the H1 (real text next to the banner image, for search engines)
+    heading: 'Club de badminton loisir à Civray et Savigné, Vienne (86)',
+    tagline: 'Tous niveaux, pour le plaisir de jouer. Première séance gratuite !',
     cta: 'Voir les créneaux',
   },
   // Club intro, translated from Andrew's badminton.txt. One string per paragraph.
@@ -45,15 +47,47 @@ export const content = {
     title: 'Adhésion',
     price: '40 €',
     per: 'par an',
-    text: "Une cotisation pour toute l'année, et c'est tout. Passez nous voir à une séance, on vous explique tout sur place.",
-    points: ['Tous niveaux, débutants bienvenus', "Badminton loisir, quelques compétitions dans l'année", 'Deux soirs de jeu par semaine', 'Matériel fourni, raquettes en prêt pour essayer'],
+    text: "Une cotisation pour toute l'année, et c'est tout. Votre première séance est gratuite : passez nous voir, on vous explique tout sur place.",
+    points: ['Première séance d\'essai gratuite', 'Tous niveaux, débutants bienvenus', "Badminton loisir, quelques compétitions dans l'année", 'Deux soirs de jeu par semaine', 'Matériel fourni, raquettes en prêt pour essayer'],
   },
   // Deliberately in English
   english: {
     title: 'English speakers welcome',
-    text: "Whether your French is fluent or still a work in progress, you'll find a friendly game here. Just turn up to a session and say hello. Equipment is provided, and there are rackets to borrow if you'd like to give it a try.",
+    text: "Whether your French is fluent or still a work in progress, you'll find a friendly game here. Your first session is free, so just turn up and say hello. Equipment is provided, and there are rackets to borrow if you'd like to give it a try.",
   },
-  photos: { title: 'À la salle' },
+  photos: {
+    title: 'À la salle',
+    alts: [
+      'Joueurs en double au Gymnase Jean-Jaurès de Civray, soirée de badminton loisir',
+      'Plusieurs terrains de badminton en jeu au gymnase de Civray',
+      'Partie de badminton entre membres du club au gymnase de Civray',
+    ],
+  },
+  faq: {
+    title: 'Questions fréquentes',
+    items: [
+      {
+        q: "Combien coûte l'adhésion au club ?",
+        a: "40 € pour toute l'année, et la première séance d'essai est gratuite.",
+      },
+      {
+        q: 'Faut-il avoir sa propre raquette ?',
+        a: 'Non. Le matériel est fourni et des raquettes sont prêtées à ceux qui veulent essayer.',
+      },
+      {
+        q: 'Les débutants sont-ils bienvenus ?',
+        a: "Oui. C'est un club de badminton loisir ouvert à tous les niveaux, du débutant au joueur confirmé.",
+      },
+      {
+        q: 'Où et quand se passent les séances ?',
+        a: 'Le lundi de 18h30 à 21h30 au Gymnase Jean-Jaurès à Civray, et le jeudi de 19h00 à 21h30 à la salle polyvalente de Savigné.',
+      },
+      {
+        q: 'Y a-t-il des compétitions ?',
+        a: "On joue avant tout pour le plaisir, avec quelques compétitions prévues au cours de l'année pour ceux qui le souhaitent.",
+      },
+    ],
+  },
   contact: {
     title: 'Nous contacter',
     text: "Une question ? Écrivez-nous par email. Infos, changements d'horaires et photos sur nos réseaux.",
