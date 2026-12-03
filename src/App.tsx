@@ -122,6 +122,7 @@ export default function App() {
                 <span className="text-lg">{t.join.per}</span>
               </p>
               <p className="mt-4 text-white/90">{t.join.text}</p>
+              {/* Bullet points hidden 3 Dec: the Questions fréquentes section covers them.
               <ul className="mt-6 space-y-2">
                 {t.join.points.map((p) => (
                   <li key={p} className="flex gap-3 text-white">
@@ -130,6 +131,7 @@ export default function App() {
                   </li>
                 ))}
               </ul>
+              */}
             </div>
             <div className="net-bg flex flex-col justify-center rounded-2xl border-2 border-sky/30 p-8">
               <p className="text-4xl" aria-hidden>🇬🇧 🏸 🇫🇷</p>
