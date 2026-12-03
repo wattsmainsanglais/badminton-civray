@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Colours taken from the club banner */
+@theme {
+  --color-sky: #2f9bf0;
+  --color-club: #0b63ce;
+  --color-ink: #0f2a4a;
+  --color-mist: #eef6fd;
+  --font-display: "Exo 2", system-ui, sans-serif;
+  --font-body: "Nunito Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  @apply bg-white font-body text-ink antialiased;
+}
+
+/* Thin "net" lines echoing the banner, used behind the hero */
+.net-bg {
+  background-image:
+    repeating-linear-gradient(60deg, rgb(47 155 240 / 0.07) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(-60deg, rgb(47 155 240 / 0.07) 0 1px, transparent 1px 28px);
+}
