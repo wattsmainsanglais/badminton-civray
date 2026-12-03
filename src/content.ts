@@ -23,7 +23,7 @@ export const content = {
   hero: {
     // Part of the H1 (real text next to the banner image, for search engines)
     heading: 'Club de badminton loisir à Civray et Savigné, Vienne (86)',
-    tagline: 'Tous niveaux, pour le plaisir de jouer. Première séance gratuite !',
+    tagline: 'Dès 16 ans, tous niveaux, pour le plaisir de jouer. Première séance gratuite !',
     cta: 'Voir les créneaux',
   },
   // Club intro, translated from Andrew's badminton.txt. One string per paragraph.
@@ -48,12 +48,12 @@ export const content = {
     price: '40 €',
     per: 'par an',
     text: "Une cotisation pour toute l'année, et c'est tout. Votre première séance est gratuite : passez nous voir, on vous explique tout sur place.",
-    points: ['Première séance d\'essai gratuite', 'Tous niveaux, débutants bienvenus', "Badminton loisir, quelques compétitions dans l'année", 'Deux soirs de jeu par semaine', 'Matériel fourni, raquettes en prêt pour essayer'],
+    points: ['Première séance d\'essai gratuite', 'Tous niveaux, débutants bienvenus', "Badminton loisir, quelques compétitions dans l'année", 'Deux soirs de jeu par semaine', 'Volants fournis, raquettes en prêt pour essayer', 'À partir de 16 ans'],
   },
   // Deliberately in English
   english: {
     title: 'English speakers welcome',
-    text: "Whether your French is fluent or still a work in progress, you'll find a friendly game here. Your first session is free, so just turn up and say hello. Equipment is provided, and there are rackets to borrow if you'd like to give it a try.",
+    text: "Whether your French is fluent or still a work in progress, you'll find a friendly game here. Your first session is free, so just turn up and say hello. Shuttlecocks are provided. It's best to bring your own racket, but we can lend you one to try. The club is open to anyone aged 16 and over.",
   },
   photos: {
     title: 'À la salle',
@@ -72,11 +72,11 @@ export const content = {
       },
       {
         q: 'Faut-il avoir sa propre raquette ?',
-        a: 'Non. Le matériel est fourni et des raquettes sont prêtées à ceux qui veulent essayer.',
+        a: "C'est préférable, mais le club peut vous prêter une raquette pour essayer. Les volants sont fournis.",
       },
       {
         q: 'Les débutants sont-ils bienvenus ?',
-        a: "Oui. C'est un club de badminton loisir ouvert à tous les niveaux, du débutant au joueur confirmé.",
+        a: "Oui. C'est un club de badminton loisir ouvert à tous les niveaux, du débutant au joueur confirmé. Le club accepte les joueurs à partir de 16 ans.",
       },
       {
         q: 'Où et quand se passent les séances ?',
